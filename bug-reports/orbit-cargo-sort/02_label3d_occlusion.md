@@ -1,6 +1,8 @@
 # BUG-02: Текст счётчика Label3D на стеллаже перекрывается установленными бочками
 
-- **Статус:** Fixed (исправлено в v0.1)
+- **Проект:** [Orbit Cargo Sort](https://github.com/DzhekiWoO/orbit-cargo-sort)
+- **Версия / Билд:** Found in v0.1
+- **Статус:** Fixed in v0.1
 - **Severity / Priority:** Minor / Medium
 - **Компонент:** UI / 3D Scene (`res://features/shelf/shelf.tscn`)
 - **Окружение:** Windows 10, Godot 4.8, сцена `warehouse.tscn`
