@@ -1,5 +1,8 @@
 # BUG-01: Пересечение и слипание предметов при случайном спавне
 
+- **Проект:** [Orbit Cargo Sort](https://github.com/DzhekiWoO/orbit-cargo-sort)
+- **Версия / Билд:** Found in v0.1 | Fixed in v0.1
+
 - **Статус:** Fixed (исправлено в v0.1)
 - **Severity / Priority:** Major / High
 - **Компонент:** Spawn System (`res://features/warehouse_game/warehouse.gd`)
