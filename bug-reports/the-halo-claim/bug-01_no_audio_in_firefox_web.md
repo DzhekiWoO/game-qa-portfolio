@@ -29,3 +29,6 @@
 
 ## Воспроизводимость
 100% в Firefox (Web build). В Windows `.exe` не воспроизводится.
+
+## Скриншот
+![По умолчанию кнопка Sound muted: OFF в меню SETTINGS и ползунки громкости подняты.](assets/bug-01_no_audio_settings.png)
