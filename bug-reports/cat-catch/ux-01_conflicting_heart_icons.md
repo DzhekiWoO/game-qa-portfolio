@@ -1,6 +1,6 @@
 # UX-01: Конфликт визуальной символики — анимация сердец при сборе рыбки путает с восстановлением жизней
 
-- **Проект:** <Название игры>
+- **Проект:** Cat Catch
 - **Тип:** UX / Visual Feedback Improvement
 - **Severity / Priority:** Trivial / Low
 - **Статус:** Verified (Fixed)
